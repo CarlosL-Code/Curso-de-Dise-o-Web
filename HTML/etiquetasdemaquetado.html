@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Etiqueta de Maquetado</title>
+  </head>
+  <body>
+
+    <!-- EJEMPLO SIN SEMANTICA-->
+    <div class="header">
+      <div class="nav">
+        <a href="#">menu 1</a>
+        <a href="#">menu 2</a>
+      </div>
+    </div>
+
+    <div class="main">
+      <div class="articulo">
+        <h3 class="titulo">Este es titulo de mi post</h3>
+        <p class="fecha">07 de septiembre de 1995</p>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae
+          repellendus aut animi, ex, a mollitia quaerat dicta nihil quos
+          doloremque veniam vel sapiente saepe asperiores magni modi deserunt.
+          Non, alias.
+        </p>
+        <img src="imagenes/paisaje2.jpg" alt="">
+      </div>
+    </div>
+
+    <div class="sidebar">
+        <p>Texto sidebar</p>
+
+    </div>
+
+    <div class="footer">
+        <p>Texto del footer</p>
+    </div>
+
+    <!-- Elementos semanticos:
+- section - Define una seccion en un documento que puede contener un grupo de contenido
+- article - Define el contenido de un sitio, por ejemplo un articulo
+- header - Define cual sera el encabezado de un sitio (navegación, logo, enlaces, etc)
+- main - Define la seccion principal de un sitio.
+- aside - Nos permite definir un area con contenido independiente al principal, como el sidebar
+- footer - Define cual sera el pie de página de un sitio.
+- figcaption - Representa la leyenda o pie de imagen.
+- figure - Representa el contenido dentro de la etiqueta <figcaption>.
+- mark - Define texto que deberia ser resaltado por el navegador web.
+- nav - Define un conjunto de enlaces de navegación.
+- summary - Define el encabezado para la etiqueta <details>.
+- details - Define los detalles adicionales de la etiqueta <summary>.
+- time - Representa un tiempo en formato de computadora.
+- code - Define código.
+- kbd - Representa teclas a presionar.
+-->
+
+
+    <!-- EJEMPLO CON SEMANTICA-->
+    <header class="header">
+      <nav class="nav">
+        <a href="#">menu 1</a>
+        <a href="#">menu 2</a>
+      </nav>
+    </header>
+
+    <main class="main">
+      <article class="articulo">
+        <h1 class="titulo">Este es titulo de mi post</h1>
+        <time datetime="1995-09-07" class="fecha">07 de septiembre de 1995</time>
+        <p>
+          Lorem ipsum dolor sit amet consectetur <mark>CARLOS LOZANO SILVA</mark> adipisicing elit. Repudiandae
+          repellendus aut animi, ex, a mollitia quaerat dicta nihil quos
+          doloremque veniam vel sapiente saepe asperiores magni modi deserunt.
+          Non, alias.
+        </p>
+        <figure>
+            <figcaption>
+                <img src="imagenes/paisaje2.jpg" alt="">
+                Montaña nevada
+            
+            </figcaption>
+        </figure>
+        
+      </article>
+
+      <section>
+        <h4>Informacion Adicional</h4>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit.</p>
+      </section>
+    </main>
+
+
+    <aside class="sidebar">
+        <p>Texto sidebar</p>
+
+    </aside>
+
+    <footer class="footer">
+        <p>Texto del footer</p>
+    </footer>
+
+  </body>
+</html>

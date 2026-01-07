@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formularios</title>
+</head>
+
+<body>
+    <form action="" name="contacto" id="contacto" method="post">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" placeholder="Carlos Lozano" maxlength="50" />
+        <!--Otros atributos: value, readonly, disable, size, maxlength-->
+        <br />
+        <hr />
+
+        <textarea name="mensaje" id="mensaje" placeholder="mensaje"></textarea>
+        <br />
+        <hr />
+
+        <label for="pais">Pais</label>
+        <select name="pais" id="pais">
+            <option value="mexico">Mexico</option>
+            <option value="chile">Chile</option>
+            <option value="españa">España</option>
+            <option value="argentina">Argentina</option>
+        </select>
+        <br />
+        <hr />
+
+        <label for="idioma">Idiomas</label><br /><br />
+        <input type="radio" id="español" value="español" name="idioma" /><label
+            for="español">Español</label><br /><br />
+        <input type="radio" id="ingles" value="ingles" name="idioma" /><label for="ingles">Ingles</label><br /><br />
+        <input type="radio" id="frances" value="frances" name="idioma" /><label for="frances">Frances</label>
+        <br />
+        <hr />
+
+        <input type="checkbox" id="terminos" name="terminos" /><label for="terminos">
+            Aceptar terminos y condiciones
+        </label>
+        <br />
+        <hr />
+
+        <input type="submit" value="Enviar datos" />
+    </form>
+</body>
+
+</html>
